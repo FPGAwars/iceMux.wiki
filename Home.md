@@ -1,4 +1,4 @@
-(logo)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/Logo/iceMux-collection-github.png)  
 
 # Contents
 
