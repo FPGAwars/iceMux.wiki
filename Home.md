@@ -1,3 +1,5 @@
+(logo)
+
 # Contents
 
 * [Introduction](#introduction)
