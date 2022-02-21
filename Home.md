@@ -43,7 +43,7 @@ TODO
 
 
 * icemux-2-1
-  * 1-bit. Flipped
+  * 2-bits
   * 3-bits
   * 4-bits
   * 5-bits
