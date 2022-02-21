@@ -7,6 +7,7 @@
   * [Quick Downloads](#quick-download) 
 * [Using the collection](#using-the-collection)  
   * [Multiplexers](#multiplexers)  
+    * [2-1 Mux](#2-1-mux)  
 
 # Introduction
 
