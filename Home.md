@@ -39,7 +39,12 @@ In this picture two similar **2-1 muxes** are shown, with **flipped inputs**
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-01.png)  
 
+
+#### Example 1: Mux2 with buttons and LEDs
+
 TODO
+
+#### Implementation
 
 
 * icemux-2-1
