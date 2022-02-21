@@ -23,6 +23,9 @@ Find **information about collections** and **how to install** them on this link:
 
 # Using the collection
 
+In this collection you will find different flavors of **Multiplexers** and **Demultiplexers**
+
+## Multiplexers
 
 TODO
 
