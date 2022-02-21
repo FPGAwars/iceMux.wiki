@@ -3,7 +3,9 @@
 # Contents
 
 * [Introduction](#introduction)  
-* [Installation in icestudio](#installation-in-icestudio)  
+* [Installation in Icestudio](#installation-in-icestudio)  
+  * [Quick Downloads](#quick-download) 
+* [Using the collection](#using-the-collection)  
 
 # Introduction
 
@@ -16,8 +18,11 @@ In this collection you will find **Multiplexers and Demultiplexers**. Use these 
 Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the icegates collection instead
 
 ### Quick Download:
-* Download the **ZIP file** from the latest release
+* Download the **ZIP file** from the latest release (TODO)
 * ...or get the ZIP file with the **latest changes** from the main branch: [iceMux.zip](https://github.com/FPGAwars/iceMux/archive/refs/heads/main.zip)
+
+# Using the collection
+
 
 TODO
 
