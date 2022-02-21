@@ -28,6 +28,16 @@ In this collection you will find different flavors of **Multiplexers** and **Dem
 
 ## Multiplexers
 
+All the multiplexers are built from the basic **2-to-1 Mux**, which in turn is built from **logic gates**
+
+### 2-1 Mux
+
+The **basic 2-to-1 multiplexer** have two channels of 1-bit and 1-bit **sel input**. There is a 1-bit output. Its value depends on the **sel** input: When it is 0, the **channel 0** (input 0) is selected and sent to the output. When it is 1, the channel 1 (input 1) is **output**
+
+In this picture two similar **2-1 muxes** are shown, with **flipped inputs**
+
+(Picture)
+
 TODO
 
 
@@ -45,6 +55,9 @@ TODO
   * 32-bits
 * icemux-4-1
 * icemux-8-1
+
+## Demultiplexers
+
 * demux-2-1
 * demux-4-1
 * demux-8-1
