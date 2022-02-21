@@ -2,7 +2,8 @@
 
 # Contents
 
-* [Introduction](#introduction)
+* [Introduction](#introduction)  
+* [Installation in icestudio](#installation-in-icestudio)  
 
 # Introduction
 
