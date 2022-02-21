@@ -36,7 +36,7 @@ The **basic 2-to-1 multiplexer** have two channels of 1-bit and 1-bit **sel inpu
 
 In this picture two similar **2-1 muxes** are shown, with **flipped inputs**
 
-(Picture)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-01.png)  
 
 TODO
 
