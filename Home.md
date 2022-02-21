@@ -8,7 +8,7 @@
 * [Using the collection](#using-the-collection)  
   * [Multiplexers](#multiplexers)  
     * [2-1 Mux](#2-1-mux)  
-      * [Example 1: Mux2-1 with buttons and LEDs](#example-1-mux2-with-buttons-and-leds)  
+      * [Example 1: Mux2-1 with buttons and LEDs](#example-1-mux-2-1-with-buttons-and-leds)  
 
 # Introduction
 
