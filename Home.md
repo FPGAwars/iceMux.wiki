@@ -30,7 +30,7 @@ In this collection you will find different flavors of **Multiplexers** and **Dem
 
 ## Multiplexers
 
-All the multiplexers are built from the basic **2-to-1 Mux**, which in turn is built from **logic gates**
+All the multiplexers are built from the basic **2-to-1 Mux**, which in turn is built from **logic gates**. There are different flavours
 
 ### 2-1 Mux
 
@@ -47,6 +47,27 @@ TODO
 
 #### Implementation
 
+TODO
+
+### Mux-2-1 Bus
+
+TODO
+
+#### Implementation
+
+TODO
+
+### N-bits channel Mux-2-1
+
+TODO
+
+#### Example 2: xxxxx
+
+TODO
+
+#### Implementation
+
+TODO
 
 * icemux-2-1
   * 2-bits
