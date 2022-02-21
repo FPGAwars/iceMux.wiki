@@ -8,10 +8,10 @@
 
 In this collection you will find **Multiplexers and Demultiplexers**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). All the components of this collection are **combinational**
 
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/intro-01.png)
+
 TODO
 
-* Dibujo
-  -
 
 * icemux-2-1
   * 1-bit. Flipped
