@@ -43,7 +43,7 @@ In this picture two similar **2-1 muxes** are shown, with **flipped inputs**
 
 #### Example 1: Mux-2-1 with buttons and LEDs
 
-This example is available on the `File/Examples/01-Mux-2-1/Alhmabra-II/01-Mux-2-1-button-LED menu`. It is an example of manually testing a **2-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is ON at its maximum bright when the button is not pressed. When the button is pressed the Led lights at half power
+This example is available on the `File/Examples/01-Mux-2-1/Alhambra-II/01-Mux-2-1-button-LED menu`. It is an example of manually testing a **2-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is ON at its maximum bright when the button is not pressed. When the button is pressed the Led lights at half power
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-02.png)
 
