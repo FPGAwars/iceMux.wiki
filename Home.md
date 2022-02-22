@@ -55,6 +55,10 @@ The **2-to-1 Mux** is implemented from **logic gates**
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-03.png)
 
+TODO
+(Flipped version)  
+(Verilog version)  
+
 ### Mux-2-1 Bus
 
 TODO
