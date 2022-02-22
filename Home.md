@@ -49,7 +49,9 @@ This example is available on the `File/Examples/01-Mux-2-1/Alhambra-II/01-Mux-2-
 
 #### Implementation
 
-TODO
+The **2-to-1 Mux** is implemented from **logic gates**
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-03.png)
 
 ### Mux-2-1 Bus
 
