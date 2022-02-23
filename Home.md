@@ -71,6 +71,10 @@ assign o = sel ? i1 : i0;
 
 ### Mux-2-1 Bus
 
+The **Mux-2-1-bus** component is exactly the same as the Mux-2-1, but both inputs, i0 and i1 are taken from the **input bus** instead of from isolated wires
+
+(Picture)
+
 TODO
 
 #### Implementation
