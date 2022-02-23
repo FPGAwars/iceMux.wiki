@@ -73,9 +73,8 @@ assign o = sel ? i1 : i0;
 
 The **Mux-2-1-bus** component is exactly the same as the Mux-2-1, but both inputs, i0 and i1 are taken from the **input bus** instead of from isolated wires
 
-(Picture)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-06.png)
 
-TODO
 
 #### Implementation
 
