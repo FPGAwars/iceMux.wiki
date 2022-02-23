@@ -76,10 +76,11 @@ The **Mux-2-1-bus** component is exactly the same as the Mux-2-1, but both input
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-06.png)
 
-
 #### Implementation
 
-TODO
+The **Mux-2-1-Bus** is implemented with an split block connected to a Mux-2-1
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-07.png)
 
 ### N-bits channel Mux-2-1
 
