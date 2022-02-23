@@ -12,6 +12,7 @@
       * [Implementation](#implementation)  
     * [Mux-2-1-Bus](#mux-2-1-bus)  
       * [Implementation](#implementation-1)  
+    * [N-bits channel Mux-2-1](#n-bits-channel-mux-2-1)  
     
 
 # Introduction
