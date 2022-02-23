@@ -55,9 +55,19 @@ The **2-to-1 Mux** is implemented from **logic gates**
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-03.png)
 
-TODO
-(Flipped version)  
-(Verilog version)  
+The 2-to-1 flipped mux is implemented using the standard 2-to-1 Mux, but with the inputs 1 and 0 interchanged
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-04.png)
+
+The **Mux-2-1-verilog** is exactly the same than the **Mux-2-1**, but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-05.png)
+
+This is the **verilog code**:
+
+```verilog
+assign o = sel ? i1 : i0;
+```
 
 ### Mux-2-1 Bus
 
