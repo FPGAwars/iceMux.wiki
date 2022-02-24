@@ -107,9 +107,9 @@ This is an example of use of the **4-bits 2-to-1 multiplexer**. Every channel ha
 
 ### 4-1 Mux
 
-TODO
+The **4-to-1 multiplexer** have four channels of 1-bit and 2-bits **sel input**. There is a 1-bit output. Its value depends on the **sel** input. When sel is equal to *n*, where n is a 2-bit number (0-3), the channel n is sent to the output
 
-The **basic 2-to-1 multiplexer** have two channels of 1-bit and 1-bit **sel input**. There is a 1-bit output. Its value depends on the **sel** input: When it is 0, the **channel 0** (input 0) is selected and sent to the output. When it is 1, the channel 1 (input 1) is **output**
+In this picture two similar **4-1 muxes** are shown, with **flipped inputs**:
 
 TODO
 
