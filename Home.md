@@ -100,7 +100,9 @@ The **2-to-1 Muxes of N bits** can be built from 2-1 Muxes of 1 bits connected i
 
 #### Example 2: 4-bits Mux-2-1 with buttons and LEDs
 
-TODO
+This is an example of use of the **4-bits 2-to-1 multiplexer**. Every channel has a 4-bits number: `1010` and `0101`. The button selects which number is displayed on the LEDs
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-10.png)
 
 #### Implementation
 
