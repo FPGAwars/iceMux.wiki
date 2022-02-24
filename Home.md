@@ -111,12 +111,22 @@ The **4-to-1 multiplexer** have four channels of 1-bit and 2-bits **sel input**.
 
 In this picture two similar **4-1 muxes** are shown, with **flipped inputs**:
 
+(picture)
+
 TODO
+* mux-1-4-Bus
+* muxF-1-4
+* mux-1-4-Verilog
 
 
 ### 8-1 Mux
 
 TODO
+* mux-1-8-Bus
+* muxF-1-8
+* mux-1-8-Verilog
+* mux-16-1-Bus
+
 
 ## Demultiplexers
 
