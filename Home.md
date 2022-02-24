@@ -114,6 +114,16 @@ In this picture two similar **4-1 muxes** are shown, with **flipped inputs**:
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-01.png)
 
+#### Example 3: Mux-4-1 with buttons and LEDs
+
+This example is available on the `File/Examples/03-Mux-4-1/Alhambra-II/03-Mux-4-1-button-LED menu`. It is an example of manually testing a **4-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. 
+
+(TODO)
+The LED is ON at its maximum bright when the button is not pressed. When the button is pressed the Led lights at half power
+
+![]()
+
+
 TODO
 * mux-1-4-Bus
 * mux-1-4-Verilog
