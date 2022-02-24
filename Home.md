@@ -143,8 +143,11 @@ assign o = (sel == 2'b00) ? i0 :
 
 ```
 
-TODO
-* mux-1-4-Bus
+### Mux-4-1 Bus
+
+The **Mux-4-1-bus** component is exactly the same as the Mux-4-1, but the four inputs are taken from the **input bus** instead of isolated wires
+
+![]()
 
 
 ### 8-1 Mux
