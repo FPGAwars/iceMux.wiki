@@ -149,6 +149,9 @@ The **Mux-4-1-bus** component is exactly the same as the Mux-4-1, but the four i
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-05.png)
 
+### N-bits channel Mux-4-1
+
+TODO
 
 ### 8-1 Mux
 
