@@ -129,8 +129,8 @@ The **Mux-4-1-Bus** is implemented from three **Mux-2-1**  and  a split block. T
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-03.png)
 
 TODO
+* (Verilog implementation)
 * mux-1-4-Bus
-* mux-1-4-Verilog
 
 
 ### 8-1 Mux
