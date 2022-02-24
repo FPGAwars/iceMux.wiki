@@ -86,15 +86,18 @@ The **Mux-2-1-Bus** is implemented with an split block connected to a Mux-2-1
 
 ### N-bits channel Mux-2-1
 
-The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 2-to-1 muxes of different channel sizes are shown:
+The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 2-to-1 muxes of different channel sizes are shown (2, 3, 4 and 8 bits):
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-08.png)
 
 #### Implementation
 
+The **2-to-1 Muxes of N bits** can be built from 2-1 Muxes of 1 bits connected in paralell. In this figure it is shown the implementation of the 2-bits Mux-2-1:
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-09.png)
 
 
-#### Example 2: xxxxx
+#### Example 2: 4-bits Mux-2-1 with buttons and LEDs
 
 TODO
 
