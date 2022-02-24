@@ -15,6 +15,7 @@
     * [N-bits channel Mux-2-1](#n-bits-channel-mux-2-1)  
       * [Implementation](#implementation-2)  
       * [Example 2: 4-bits Mux-2-1 with buttons and LEDs](#example-2-4-bits-mux-2-1-with-buttons-and-leds)  
+    * [4-1 Mux](#4-1-mux)  
     
 
 # Introduction
