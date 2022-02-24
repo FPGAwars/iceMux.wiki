@@ -93,7 +93,7 @@ The **input channels** of multiplexer can have **any size**. These **N-bits chan
 
 #### Implementation
 
-The **2-to-1 Muxes of N bits** can be built from 2-1 Muxes of 1 bits connected in paralell. In this figure it is shown the implementation of the 2-bits Mux-2-1:
+The **2-to-1 Muxes of N bits** can be built from 2-1 Muxes of 1 bits connected in paralell. In this figure it is shown the **implementation of the 2-bits Mux-2-1**:
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-09.png)
 
@@ -104,24 +104,18 @@ This is an example of use of the **4-bits 2-to-1 multiplexer**. Every channel ha
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-10.png)
 
-#### Implementation
+### 4-1 Mux
 
 TODO
 
-* icemux-2-1
-  * 2-bits
-  * 3-bits
-  * 4-bits
-  * 5-bits
-  * 6-bits
-  * 7-bits
-  * 8-bits
-  * 12-bits
-  * 16-bits
-  * 24-bits
-  * 32-bits
-* icemux-4-1
-* icemux-8-1
+The **basic 2-to-1 multiplexer** have two channels of 1-bit and 1-bit **sel input**. There is a 1-bit output. Its value depends on the **sel** input: When it is 0, the **channel 0** (input 0) is selected and sent to the output. When it is 1, the channel 1 (input 1) is **output**
+
+TODO
+
+
+### 8-1 Mux
+
+TODO
 
 ## Demultiplexers
 
