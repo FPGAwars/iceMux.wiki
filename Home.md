@@ -85,6 +85,10 @@ The **Mux-2-1-Bus** is implemented with an split block connected to a Mux-2-1
 
 ### N-bits channel Mux-2-1
 
+The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure it is shown a 2-bits 2-to-1 Mux:
+
+(Figure)
+
 TODO
 
 #### Example 2: xxxxx
