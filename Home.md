@@ -16,6 +16,7 @@
       * [Implementation](#implementation-2)  
       * [Example 2: 4-bits Mux-2-1 with buttons and LEDs](#example-2-4-bits-mux-2-1-with-buttons-and-leds)  
     * [4-1 Mux](#4-1-mux)  
+      * [Example 3: 4-bits Mux-4-1 with buttons and LEDs](#example-3-mux-4-1-with-buttons-and-leds)  
       
     
 
