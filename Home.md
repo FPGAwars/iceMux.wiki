@@ -39,7 +39,7 @@ In this collection you will find different flavors of **Multiplexers** and **Dem
 
 All the multiplexers are built from the basic **2-to-1 Mux**, which in turn is built from **logic gates**. There are different flavours
 
-### 2-1 Mux
+### Mux-2-1
 
 The **basic 2-to-1 multiplexer** have two channels of 1-bit and 1-bit **sel input**. There is a 1-bit output. Its value depends on the **sel** input: When it is 0, the **channel 0** (input 0) is selected and sent to the output. When it is 1, the channel 1 (input 1) is **output**
 
