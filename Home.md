@@ -128,8 +128,22 @@ The **Mux-4-1-Bus** is implemented from three **Mux-2-1**  and  a split block. T
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-03.png)
 
+The **Mux-4-1-verilog** is exactly the same than the **Mux-4-1**, but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-04.png)
+
+This is the **verilog code**:
+
+```verilog
+/-- Mux-4-1
+assign o = (sel == 2'b00) ? i0 :
+           (sel == 2'b01) ? i1 :
+           (sel == 2'b10) ? i2 : 
+                            i3;
+
+```
+
 TODO
-* (Verilog implementation)
 * mux-1-4-Bus
 
 
