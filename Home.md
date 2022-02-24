@@ -121,6 +121,11 @@ This example is available on the `File/Examples/03-Mux-4-1/Alhambra-II/03-Mux-4-
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-02.png)
 
+#### Implementation
+
+The **Mux-4-1-Bus** is implemented from three **Mux-2-1**  and  a split block. The first two Mux-2-1 work in paralell and select the two most significant bits (sel=1x) or the two least significant bits (sel=0x). The last Mux-2-1 select between these two bits
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-03.png)
 
 TODO
 * mux-1-4-Bus
