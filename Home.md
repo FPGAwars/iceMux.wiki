@@ -117,12 +117,9 @@ In this picture two similar **4-1 muxes** are shown, with **flipped inputs**:
 
 #### Example 3: Mux-4-1 with buttons and LEDs
 
-This example is available on the `File/Examples/03-Mux-4-1/Alhambra-II/03-Mux-4-1-button-LED menu`. It is an example of manually testing a **4-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. 
+This example is available on the `File/Examples/03-Mux-4-1/Alhambra-II/03-Mux-4-1-button-LED menu`. It is an example of manually testing a **4-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. There are four signal with duty cicles of 0%, 25%, 50% and 100%. Initially the channel 0 is selected. By pressing the button the following channels are selected: 1,2,3 and 0 again
 
-(TODO)
-The LED is ON at its maximum bright when the button is not pressed. When the button is pressed the Led lights at half power
-
-![]()
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-02.png)
 
 
 TODO
