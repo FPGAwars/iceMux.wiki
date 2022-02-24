@@ -16,6 +16,7 @@
       * [Implementation](#implementation-2)  
       * [Example 2: 4-bits Mux-2-1 with buttons and LEDs](#example-2-4-bits-mux-2-1-with-buttons-and-leds)  
     * [4-1 Mux](#4-1-mux)  
+      
     
 
 # Introduction
@@ -111,11 +112,10 @@ The **4-to-1 multiplexer** have four channels of 1-bit and 2-bits **sel input**.
 
 In this picture two similar **4-1 muxes** are shown, with **flipped inputs**:
 
-(picture)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-01.png)
 
 TODO
 * mux-1-4-Bus
-* muxF-1-4
 * mux-1-4-Verilog
 
 
