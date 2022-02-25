@@ -20,7 +20,7 @@
       * [Implementation](#implementation-3)  
     * [Mux 4-1-Bus](#mux-4-1-bus)  
     * [N-bits channel Mux-4-1](#n-bits-channel-mux-4-1)  
-      * [Exaple 4: 4-bits Mux-4-1 with buttons and LEDs](#example-4-4-bits-mux-4-1-with-buttons-and-leds)  
+      * [Example 4: 4-bits Mux-4-1 with buttons and LEDs](#example-4-4-bits-mux-4-1-with-buttons-and-leds)  
       
     
 
