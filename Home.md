@@ -160,9 +160,67 @@ The **input channels** of multiplexer can have **any size**. These **N-bits chan
 
 #### Example 4: 4-bits Mux-4-1 with buttons and LEDs
 
+(Show 4 number on the LEDs)
+
 TODO
 
 ### 8-1 Mux
+
+The **8-to-1 multiplexer** have eight channels of 1-bit, and 3-bits **sel input**. There is a 1-bit output. Its value depends on the **sel** input. When sel is equal to *n*, where n is a 3-bit number (0-7), the channel *n* is sent to the output
+
+In this picture two similar **8-1 muxes** are shown, with **flipped inputs**:
+
+TODO
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-01.png)
+
+#### Example 5: Mux-8-1 with buttons and LEDs
+
+TODO
+This example is available on the `File/Examples/03-Mux-4-1/Alhambra-II/03-Mux-4-1-button-LED menu`. It is an example of manually testing a **4-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. There are four signal with duty cicles of 0%, 25%, 50% and 100%. Initially the channel 0 is selected. By pressing the button the following channels are selected: 1,2,3 and 0 again
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-02.png)
+
+#### Implementation
+
+TODO
+
+The **Mux-4-1-Bus** is implemented from three **Mux-2-1**  and  a split block. The first two Mux-2-1 work in paralell and select the two most significant bits (sel=1x) or the two least significant bits (sel=0x). The last Mux-2-1 select between these two bits
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-03.png)
+
+The **Mux-4-1-verilog** is exactly the same than the **Mux-4-1**, but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-04.png)
+
+This is the **verilog code**:
+
+```verilog
+/-- Mux-4-1
+assign o = (sel == 2'b00) ? i0 :
+           (sel == 2'b01) ? i1 :
+           (sel == 2'b10) ? i2 : 
+                            i3;
+
+```
+
+### Mux-8-1 Bus
+
+The **Mux-4-1-bus** component is exactly the same as the Mux-4-1, but the four inputs are taken from the **input bus** instead of isolated wires
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-05.png)
+
+### N-bits channel Mux-8-1
+
+The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 4-to-1 muxes of different channel sizes are shown (2, 3, 4 and 8 bits):
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-06.png)
+
+#### Example 6: 4-bits Mux-4-1 with buttons and LEDs
+
+(Show 4 number on the LEDs)
+
+TODO
 
 TODO
 * mux-1-8-Bus
