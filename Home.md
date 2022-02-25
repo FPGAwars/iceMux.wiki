@@ -155,13 +155,7 @@ The **Mux-4-1-bus** component is exactly the same as the Mux-4-1, but the four i
 
 The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 4-to-1 muxes of different channel sizes are shown (2, 3, 4 and 8 bits):
 
-TODO
-
-(Picture)
-
-![]()
-
-TODO
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-06.png)
 
 ### 8-1 Mux
 
