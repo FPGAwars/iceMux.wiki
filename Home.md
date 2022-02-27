@@ -160,9 +160,9 @@ The **input channels** of multiplexer can have **any size**. These **N-bits chan
 
 #### Example 4: 4-bits Mux-4-1 with buttons and LEDs
 
-(Show 4 number on the LEDs)
+This is an example of use of the **4-bits 4-to-1 multiplexer**. Every channel has a 4-bits number: `1010`, `0101`, `0011` and `1100`. The buttons selects which number is displayed on the LEDs: channels from 0 to 3
 
-TODO
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-07.png)
 
 ### 8-1 Mux
 
