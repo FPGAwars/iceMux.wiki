@@ -164,6 +164,12 @@ This is an example of use of the **4-bits 4-to-1 multiplexer**. Every channel ha
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-07.png)
 
+#### Implementation
+
+The 4-bits Mux-4-1 is implemented by means of **four 1-bits Mux-4-1 muxes in paralell**, and the necessary **Join** and **Split** blocks
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-08.png)
+
 ### 8-1 Mux
 
 The **8-to-1 multiplexer** have eight channels of 1-bit, and 3-bits **sel input**. There is a 1-bit output. Its value depends on the **sel** input. When sel is equal to *n*, where n is a 3-bit number (0-7), the channel *n* is sent to the output
