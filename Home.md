@@ -25,6 +25,7 @@
     * [8-1 Mux](#8-1-mux)  
       * [Implementation](#implementation-5)  
     * [Mux 8-1-Bus](#mux-8-1-bus)  
+    * [N-bits channel Mux 8-1](#n-bits-channel-mux-8-1)  
       
     
 
