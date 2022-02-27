@@ -24,7 +24,7 @@
       * [Implementation](#implementation-4)  
     * [8-1 Mux](#8-1-mux)  
       * [Implementation](#implementation-5)  
-      * [Mux 8-1-Bus](#mux-8-1-bus)  
+    * [Mux 8-1-Bus](#mux-8-1-bus)  
       
     
 
