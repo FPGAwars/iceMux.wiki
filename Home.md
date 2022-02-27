@@ -214,7 +214,7 @@ assign o = (sel == 3'b000) ? i0 :
 
 ### Mux-8-1 Bus
 
-The **Mux-4-1-bus** component is exactly the same as the Mux-4-1, but the four inputs are taken from the **input bus** instead of isolated wires
+The **Mux-8-1-bus** component is exactly the same as the Mux-8-1, but the eight inputs are taken from the **input bus** instead of isolated wires
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-05.png)
 
