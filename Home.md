@@ -189,13 +189,11 @@ This example is available on the `File/Examples/05-Mux-8-1/Alhambra-II/05-Mux-8-
 
 #### Implementation
 
-TODO
+The **Mux-8-1-Bus** is implemented from two **Mux-4-1**, one **Mux-2-1** and  a split block. The first two Mux-4-1 work in paralell and select the four odd numbers (block of 4 bits) or the four event numbers. The last Mux-2-1 select between these two bits
 
-The **Mux-4-1-Bus** is implemented from three **Mux-2-1**  and  a split block. The first two Mux-2-1 work in paralell and select the two most significant bits (sel=1x) or the two least significant bits (sel=0x). The last Mux-2-1 select between these two bits
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-8-1-03.png)
 
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-03.png)
-
-The **Mux-4-1-verilog** is exactly the same than the **Mux-4-1**, but implemented directly in **verilog**:
+The **Mux-8-1-verilog** is exactly the same than the **Mux-8-1**, but implemented directly in **verilog**:
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-04.png)
 
