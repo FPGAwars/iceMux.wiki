@@ -182,10 +182,9 @@ In this picture two similar **8-1 muxes** are shown, with **flipped inputs**:
 
 #### Example 5: Mux-8-1 with buttons and LEDs
 
-TODO
-This example is available on the `File/Examples/03-Mux-4-1/Alhambra-II/03-Mux-4-1-button-LED menu`. It is an example of manually testing a **4-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. There are four signal with duty cicles of 0%, 25%, 50% and 100%. Initially the channel 0 is selected. By pressing the button the following channels are selected: 1,2,3 and 0 again
+This example is available on the `File/Examples/05-Mux-8-1/Alhambra-II/05-Mux-8-1-button-LED menu`. It is an example of manually testing a **8-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. There are four signal with duty cicles of 0%, 1.5%,  3%, 6%, 12%, 25%, 50% and 100%. Initially the channel 0 is selected. By pressing the button the following channels are selected: 0,1,2,3,4,5,6,7 and 0 again
 
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-02.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-8-1-02.png)
 
 #### Implementation
 
