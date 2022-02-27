@@ -237,8 +237,6 @@ This is an example of use of the **4-bits 4-to-1 multiplexer**. Every channel ha
 
 TODO
 * mux-1-8-Bus
-* muxF-1-8
-* mux-1-8-Verilog
 * mux-16-1-Bus
 
 
