@@ -178,9 +178,7 @@ The **8-to-1 multiplexer** have eight channels of 1-bit, and 3-bits **sel input*
 
 In this picture two similar **8-1 muxes** are shown, with **flipped inputs**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-01.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-8-1-01.png)
 
 #### Example 5: Mux-8-1 with buttons and LEDs
 
