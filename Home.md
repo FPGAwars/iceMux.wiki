@@ -244,9 +244,18 @@ This is an example of use of the **4-bits 8-to-1 multiplexer**. Every channel ha
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-8-1-08.png)
 
-## Demultiplexers
+# Demultiplexers
 
-* demux-2-1
+The main demultiplexer are **1-to-2**, **1-to-4** and **1-to-4**. There are different flavours for all of them: Standard, Bus output and N-bits channel
+
+## DeMux-2-1
+
+TODO
+
+All the multiplexers are built from the basic **2-to-1 Mux**, which in turn is built from **logic gates**. There are different flavours
+
+### Standard Mux-2-1
+
 * demux-4-1
 * demux-8-1
 
