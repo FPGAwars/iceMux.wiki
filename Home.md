@@ -249,13 +249,13 @@ This is an example of use of the **4-bits 8-to-1 multiplexer**. Every channel ha
 
 The main demultiplexer are **1-to-2**, **1-to-4** and **1-to-4**. There are different flavours for all of them: Standard, Bus output and N-bits channel
 
-## DeMux-2-1
+## DeMux-1-2
+
+All the demultiplexers are built from the basic **1-to-2 DeMux**, which in turn is built from **logic gates**. There are different flavours
+
+### Standard DeMux-1-2
 
 TODO
-
-All the multiplexers are built from the basic **2-to-1 Mux**, which in turn is built from **logic gates**. There are different flavours
-
-### Standard Mux-2-1
 
 * demux-4-1
 * demux-8-1
