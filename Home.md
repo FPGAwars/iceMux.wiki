@@ -5,9 +5,9 @@
 * [Introduction](#introduction)  
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download) 
-* [Using the collection](#using-the-collection)  
-  * [Multiplexers](#multiplexers)  
-    * [Mux 2-1](#mux-2-1)  
+* [Multiplexers](#multiplexers)  
+  * [Mux 2-1](#mux-2-1)
+    * [Standard Mux-2-1]()  
       * [Example 1: Mux2-1 with buttons and LEDs](#example-1-mux-2-1-with-buttons-and-leds)  
       * [Implementation](#implementation)  
     * [Mux-2-1-Bus](#mux-2-1-bus)  
@@ -15,7 +15,7 @@
     * [N-bits channel Mux-2-1](#n-bits-channel-mux-2-1)  
       * [Implementation](#implementation-2)  
       * [Example 2: 4-bits Mux-2-1 with buttons and LEDs](#example-2-4-bits-mux-2-1-with-buttons-and-leds)  
-    * [4-1 Mux](#4-1-mux)  
+  * [4-1 Mux](#4-1-mux)  
       * [Example 3: 4-bits Mux-4-1 with buttons and LEDs](#example-3-mux-4-1-with-buttons-and-leds)  
       * [Implementation](#implementation-3)  
     * [Mux 4-1-Bus](#mux-4-1-bus)  
@@ -45,15 +45,15 @@ Find **information about collections** and **how to install** them on this link:
 * Download the **ZIP file** from the latest release (TODO)
 * ...or get the ZIP file with the **latest changes** from the main branch: [iceMux.zip](https://github.com/FPGAwars/iceMux/archive/refs/heads/main.zip)
 
-# Using the collection
+# Multiplexers
 
-In this collection you will find different flavors of **Multiplexers** and **Demultiplexers**
+The main multiplexer are **2-to-1**, **4-to-1** and **8-to-1**. There are different flavours for all of them: Standard, Bus input and N-bits channel
 
-## Multiplexers
+## Mux-2-1
 
 All the multiplexers are built from the basic **2-to-1 Mux**, which in turn is built from **logic gates**. There are different flavours
 
-### Mux-2-1
+### Standard Mux-2-1
 
 The **basic 2-to-1 multiplexer** have two channels of 1-bit and 1-bit **sel input**. There is a 1-bit output. Its value depends on the **sel** input: When it is 0, the **channel 0** (input 0) is selected and sent to the output. When it is 1, the channel 1 (input 1) is **output**
 
