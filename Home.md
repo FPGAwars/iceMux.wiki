@@ -231,12 +231,9 @@ The **input channels** of multiplexer can have **any size**. These **N-bits chan
 
 TODO
 
-This is an example of use of the **4-bits 4-to-1 multiplexer**. Every channel has a 4-bits number: `1010`, `0101`, `0011` and `1100`. The buttons selects which number is displayed on the LEDs: channels from 0 to 3
+This is an example of use of the **4-bits 8-to-1 multiplexer**. Every channel has a 4-bits number: `0001`, `0010`, `0100`, `1000`, `1001`, `1010`,`1100` and `1100`. The buttons selects which number is displayed on the LEDs: channels from 0 to 7
 
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-07.png)
-
-
-TODO
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-8-1-08.png)
 
 ## Demultiplexers
 
