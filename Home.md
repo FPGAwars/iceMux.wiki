@@ -7,7 +7,7 @@
   * [Quick Downloads](#quick-download) 
 * [Multiplexers](#multiplexers)  
   * [Mux 2-1](#mux-2-1)
-    * [Standard Mux-2-1]()  
+    * [Standard Mux-2-1](#standard-mux-2-1)  
       * [Example 1: Mux2-1 with buttons and LEDs](#example-1-mux-2-1-with-buttons-and-leds)  
       * [Implementation](#implementation)  
     * [Mux-2-1-Bus](#mux-2-1-bus)  
