@@ -23,12 +23,13 @@
     * [N-bits channel Mux-4-1](#n-bits-channel-mux-4-1)  
       * [Example 4: 4-bits Mux-4-1 with buttons and LEDs](#example-4-4-bits-mux-4-1-with-buttons-and-leds)  
       * [Implementation](#implementation-4)  
-    * [8-1 Mux](#8-1-mux)  
+  * [Mux 8-1](#8-1-mux)
+    * [Standard Mux-8-1]()  
       * [Implementation](#implementation-5)  
     * [Mux 8-1-Bus](#mux-8-1-bus)  
     * [N-bits channel Mux 8-1](#n-bits-channel-mux-8-1)  
       * [Example 6: 4-bits Mux-8-1 with buttons and LEDs](#example-6-4-bits-mux-8-1-with-buttons-and-leds)  
-  * [Demultiplexers](#demultiplexers)
+* [Demultiplexers](#demultiplexers)
       
     
 
