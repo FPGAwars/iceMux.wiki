@@ -224,11 +224,11 @@ The **Mux-8-1-bus** component is exactly the same as the Mux-8-1, but the eight 
 
 The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 8-to-1 muxes of different channel sizes are shown (2, 3, 4 and 8 bits):
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-4-1-06.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-8-1-07.png)
 
 #### Example 6: 4-bits Mux-4-1 with buttons and LEDs
+
+TODO
 
 This is an example of use of the **4-bits 4-to-1 multiplexer**. Every channel has a 4-bits number: `1010`, `0101`, `0011` and `1100`. The buttons selects which number is displayed on the LEDs: channels from 0 to 3
 
@@ -236,9 +236,6 @@ This is an example of use of the **4-bits 4-to-1 multiplexer**. Every channel ha
 
 
 TODO
-* mux-1-8-Bus
-* mux-16-1-Bus
-
 
 ## Demultiplexers
 
