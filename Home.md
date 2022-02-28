@@ -226,7 +226,7 @@ The **input channels** of multiplexer can have **any size**. These **N-bits chan
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-8-1-07.png)
 
-#### Example 6: 4-bits Mux-4-1 with buttons and LEDs
+#### Example 6: 4-bits Mux-8-1 with buttons and LEDs
 
 TODO
 
