@@ -31,6 +31,7 @@
       * [Example 6: 4-bits Mux-8-1 with buttons and LEDs](#example-6-4-bits-mux-8-1-with-buttons-and-leds)  
 * [Demultiplexers](#demultiplexers)  
   * [Demux 1-2](#demux-1-2)  
+    * [Standard Demux-1-2](#standard-demux-1-2)  
       
     
 
