@@ -15,7 +15,8 @@
     * [N-bits channel Mux-2-1](#n-bits-channel-mux-2-1)  
       * [Implementation](#implementation-2)  
       * [Example 2: 4-bits Mux-2-1 with buttons and LEDs](#example-2-4-bits-mux-2-1-with-buttons-and-leds)  
-  * [4-1 Mux](#4-1-mux)  
+  * [Mux 4-1](#4-1-mux)  
+    * [Standard Mux 4-1]()
       * [Example 3: 4-bits Mux-4-1 with buttons and LEDs](#example-3-mux-4-1-with-buttons-and-leds)  
       * [Implementation](#implementation-3)  
     * [Mux 4-1-Bus](#mux-4-1-bus)  
@@ -118,7 +119,11 @@ This is an example of use of the **4-bits 2-to-1 multiplexer**. Every channel ha
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-10.png)
 
-### 4-1 Mux
+## Mux 4-1
+
+The **4-to-1** multiplexer is built from **2-to-1** Multiplexers, which in turn are built from **logic gates**. There are different flavours
+
+### Standard Mux-4-1
 
 The **4-to-1 multiplexer** have four channels of 1-bit and 2-bits **sel input**. There is a 1-bit output. Its value depends on the **sel** input. When sel is equal to *n*, where n is a 2-bit number (0-3), the channel n is sent to the output
 
