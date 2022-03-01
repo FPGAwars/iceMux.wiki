@@ -256,7 +256,7 @@ All the demultiplexers are built from the basic **1-to-2 DeMux**, which in turn 
 
 ### Standard DeMux-1-2
 
-The **basic 1-to-2 demultiplexer** have two output channels of 1-bit, one 1-bit **sel input** and one 1-bit input. The input is output to the channel given by the **sel** input: When it is 0, it is output to the **channel 0**. When it is 1, it is output to the channel 1
+The **basic 1-to-2 demultiplexer** have two output channels of 1-bit, one 1-bit input channel and one 1-bit **sel input**. The input is output to the channel given by the **sel** input: When it is 0, it is output to the **channel 0**. When it is 1, it is output to the channel 1
 
 In this picture two similar **1-2 demuxes** are shown, with **flipped outputs**
 
