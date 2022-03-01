@@ -35,6 +35,7 @@
       * [Example 7: Demux-1-2 with buttons and LEDs](#example-7-demux-1-2-with-buttons-and-leds)  
       * [Implementation](#implementation-6)  
     * [Demux 1-2 Bus](#demux-1-2-bus)  
+      * [Implementation](#implementation-7)  
       
     
 
