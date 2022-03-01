@@ -278,11 +278,11 @@ The **1-to-2 DeMux** is implemented from **logic gates**
 
 The 1-to-2 flipped mux is implemented using the standard 1-to-2 DeMux, but with the outputs 1 and 0 interchanged
 
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-04.png)
+
+The **DeMux-1-2-verilog** is exactly the same than the **DeMux-1-2**, but implemented directly in **verilog**:
+
 TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-04.png)
-
-The **Mux-2-1-verilog** is exactly the same than the **Mux-2-1**, but implemented directly in **verilog**:
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-05.png)
 
