@@ -282,19 +282,13 @@ The 1-to-2 flipped mux is implemented using the standard 1-to-2 DeMux, but with 
 
 The **DeMux-1-2-verilog** is exactly the same than the **DeMux-1-2**, but implemented directly in **verilog**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-05.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-05.png)
 
 This is the **verilog code**:
 
 ```verilog
-assign o = sel ? i1 : i0;
+assign {o1,o0} = i << sel;
 ```
-
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-03.png)
 
 TODO
 
