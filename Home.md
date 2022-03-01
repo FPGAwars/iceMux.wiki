@@ -293,13 +293,13 @@ assign {o1,o0} = i << sel;
 
 ### DeMux-1-2 Bus
 
-TODO
+The **DeMux-1-2-bus** component is exactly the same as the DeMux-1-2, but both outputs, o0 and o1 are taken from the **output bus** instead of isolated wires
 
-The **Mux-2-1-bus** component is exactly the same as the Mux-2-1, but both inputs, i0 and i1 are taken from the **input bus** instead of from isolated wires
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-06.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-06.png)
 
 #### Implementation
+
+TODO
 
 The **Mux-2-1-Bus** is implemented with an split block connected to a Mux-2-1
 
