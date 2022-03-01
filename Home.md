@@ -272,6 +272,30 @@ This example is available on the `File/Examples/07-DeMux-1-2/Alhambra-II/07-DeMu
 
 #### Implementation
 
+The **1-to-2 DeMux** is implemented from **logic gates**
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-03.png)
+
+The 1-to-2 flipped mux is implemented using the standard 1-to-2 DeMux, but with the outputs 1 and 0 interchanged
+
+TODO
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-04.png)
+
+The **Mux-2-1-verilog** is exactly the same than the **Mux-2-1**, but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-05.png)
+
+This is the **verilog code**:
+
+```verilog
+assign o = sel ? i1 : i0;
+```
+
+TODO
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-03.png)
+
 TODO
 
 * demux-4-1
