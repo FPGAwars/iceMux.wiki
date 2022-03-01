@@ -36,6 +36,7 @@
       * [Implementation](#implementation-6)  
     * [Demux 1-2 Bus](#demux-1-2-bus)  
       * [Implementation](#implementation-7)  
+      * [N-bits channel Demux-1-2](#n-bits-channel-demux-1-2)  
       
     
 
