@@ -304,6 +304,28 @@ The **DeMux-1-2-Bus** is implemented with a DeMux-1-2 connected to a joint block
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-07.png)
 
+### N-bits channel DeMux-1-2
+
+TODO
+
+The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 2-to-1 muxes of different channel sizes are shown (2, 3, 4 and 8 bits):
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-08.png)
+
+#### Implementation
+
+The **2-to-1 Muxes of N bits** can be built from 2-1 Muxes of 1 bits connected in paralell. In this figure it is shown the **implementation of the 2-bits Mux-2-1**:
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-09.png)
+
+
+#### Example 2: 4-bits Mux-2-1 with buttons and LEDs
+
+This is an example of use of the **4-bits 2-to-1 multiplexer**. Every channel has a 4-bits number: `1010` and `0101`. The button selects which number is displayed on the LEDs
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-10.png)
+
+
 TODO
 
 * demux-4-1
