@@ -260,9 +260,7 @@ The **basic 1-to-2 demultiplexer** have two output channels of 1-bit, one 1-bit 
 
 In this picture two similar **1-2 demuxes** are shown, with **flipped outputs**
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-01.png)  
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-01.png)  
 
 TODO
 
