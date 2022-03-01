@@ -300,11 +300,9 @@ The **DeMux-1-2-bus** component is exactly the same as the DeMux-1-2, but both o
 
 #### Implementation
 
-TODO
+The **DeMux-1-2-Bus** is implemented with a DeMux-1-2 connected to a joint block 
 
-The **Mux-2-1-Bus** is implemented with an split block connected to a Mux-2-1
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-07.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-07.png)
 
 TODO
 
