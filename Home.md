@@ -38,6 +38,7 @@
       * [Implementation](#implementation-7)  
     * [N-bits channel Demux-1-2](#n-bits-channel-demux-1-2)  
       * [Implementation](#implementation-8)  
+      * [Example 8: 4-bits Demux-1-2 with buttons and LEDs](#example-8-4-bits-demux-1-2-with-buttons-and-leds)  
       
     
 
