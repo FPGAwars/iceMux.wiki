@@ -41,7 +41,7 @@
       * [Example 8: 4-bits Demux-1-2 with buttons and LEDs](#example-8-4-bits-demux-1-2-with-buttons-and-leds)  
   * [Demux 1-4](#demux-1-4)  
     * [Standard Demux-1-4](#standard-demux-1-4)  
-      * [Example 8: Demux-1-4 with buttons and LEDs](#example-8-demux-1-4-with-buttons-and-leds)  
+      * [Example 9: Demux-1-4 with buttons and LEDs](#example-9-demux-1-4-with-buttons-and-leds)  
       
     
 
