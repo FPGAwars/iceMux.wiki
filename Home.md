@@ -40,6 +40,7 @@
       * [Implementation](#implementation-8)  
       * [Example 8: 4-bits Demux-1-2 with buttons and LEDs](#example-8-4-bits-demux-1-2-with-buttons-and-leds)  
   * [Demux 1-4](#demux-1-4)  
+    * [Standard Demux-1-4](#standard-demux-1-4)  
       
     
 
