@@ -338,7 +338,7 @@ The **1-to-4 demultiplexer** have four output channels of 1-bit, one 1-bit input
 
 In this picture two similar **1-4 demuxes** are shown, with **flipped outputs**
 
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-01.png)  
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-01.png)  
 
 TODO
 
