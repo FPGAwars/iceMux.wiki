@@ -350,15 +350,11 @@ This example is available on the `File/Examples/09-DeMux-1-4/Alhambra-II/09-DeMu
 
 #### Implementation
 
+The **1-to-4 DeMux** is implemented from three **1-to-2 Demultiplexers** and a split block
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-03.png)
+
 TODO
-
-The **1-to-2 DeMux** is implemented from **logic gates**
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-03.png)
-
-The 1-to-2 flipped mux is implemented using the standard 1-to-2 DeMux, but with the outputs 1 and 0 interchanged
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-04.png)
 
 The **DeMux-1-2-verilog** is exactly the same than the **DeMux-1-2**, but implemented directly in **verilog**:
 
