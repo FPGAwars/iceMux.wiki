@@ -354,16 +354,15 @@ The **1-to-4 DeMux** is implemented from three **1-to-2 Demultiplexers** and a s
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-03.png)
 
-TODO
-
 The **DeMux-1-2-verilog** is exactly the same than the **DeMux-1-2**, but implemented directly in **verilog**:
 
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-05.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-04.png)
 
 This is the **verilog code**:
 
 ```verilog
-assign {o1,o0} = i << sel;
+assign {o3, o2, o1, o0} = i << sel;
+
 ```
 
 TODO
