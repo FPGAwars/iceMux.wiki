@@ -331,9 +331,9 @@ This is an example of use of the **4-bits 1-to-2 demultiplexer**. The 4-bits con
 
 All the demultiplexers are built from the basic **1-to-2 DeMux**, which in turn is built from **logic gates**. There are different flavours
 
-### Standard DeMux-1-2
+### Standard DeMux-1-4
 
-The **basic 1-to-2 demultiplexer** have four output channels of 1-bit, one 1-bit input channel and one 1-bit **sel input**. The input is sent to the output channel given by the **sel** input: 0-3
+The **1-to-4 demultiplexer** have four output channels of 1-bit, one 1-bit input channel and one 1-bit **sel input**. The input is sent to the output channel given by the **sel** input: 0-3
 
 In this picture two similar **1-4 demuxes** are shown, with **flipped outputs**
 
