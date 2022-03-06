@@ -388,6 +388,11 @@ The **input channels** of multiplexer can have **any size**. These **N-bits chan
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-08.png)
 
+* 2-bits Demux-1-4
+* 3-bits Demux-1-4
+* 4-bits Demux-1-4
+* 8-bits Demux-1-4
+
 TODO
 
 * demux-1-8
