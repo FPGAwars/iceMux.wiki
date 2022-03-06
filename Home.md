@@ -372,6 +372,11 @@ The **DeMux-1-4-bus** component is exactly the same as the DeMux-1-4, but all th
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-05.png)
 
+#### Implementation
+
+The **DeMux-1-4-Bus** is implemented with a DeMux-1-4 connected to a joint block 
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-07.png)
 
 TODO
 
