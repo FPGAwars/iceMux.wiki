@@ -46,6 +46,7 @@
     * [Demux 1-4 Bus](#demux-1-4-bus)  
       * [Implementation](#implementation-10)  
     * [N bits channel Demux-1-4](#n-bits-channel-demux-1-4)  
+    
       
     
 
@@ -390,9 +391,7 @@ The **input channels** of multiplexer can have **any size**. These **N-bits chan
 
 The **1-to-4 Demuxes of N bits** can be built from 1-2 DeMuxes of 1 bits connected in paralell. In this figure it is shown the **implementation of the 2-bits DeMux-1-4**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-09.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-08.png)
 
 
 #### Example 8: 4-bits DeMux-1-2 with buttons and LEDs
