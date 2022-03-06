@@ -345,7 +345,7 @@ All the demultiplexers are built from the basic **1-to-2 DeMux**, which in turn 
 
 ### Standard DeMux-1-4
 
-The **1-to-4 demultiplexer** have four output channels of 1-bit, one 1-bit input channel and one 1-bit **sel input**. The input is sent to the output channel given by the **sel** input: 0-3
+The **1-to-4 demultiplexer** have four output channels of 1-bit, one 1-bit input channel and one 2-bits **sel input**. The input is sent to the output channel given by the **sel** input: 0-3
 
 In this picture two similar **1-4 demuxes** are shown, with **flipped outputs**
 
@@ -410,11 +410,11 @@ All the 1-to-8 demultiplexers are built from **1-to-4 DeMux**. There are differe
 
 ### Standard DeMux-1-8
 
+The **1-to-8 demultiplexer** have eight output channels of 1-bit, one 1-bit input channel and one 3-bits **sel input**. The input is sent to the output channel given by the **sel** input: 0-7
+
+In this picture two similar **1-7 demuxes** are shown, with **flipped outputs**
+
 TODO
-
-The **1-to-4 demultiplexer** have four output channels of 1-bit, one 1-bit input channel and one 1-bit **sel input**. The input is sent to the output channel given by the **sel** input: 0-3
-
-In this picture two similar **1-4 demuxes** are shown, with **flipped outputs**
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-01.png)  
 
