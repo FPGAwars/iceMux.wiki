@@ -44,6 +44,7 @@
       * [Example 9: Demux-1-4 with buttons and LEDs](#example-9-demux-1-4-with-buttons-and-leds)  
       * [Implementation](#implementation-9)  
     * [Demux 1-4 Bus](#demux-1-4-bus)  
+      * [Implementation](#implementation-10)  
       
     
 
