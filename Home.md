@@ -401,9 +401,10 @@ This is an example of use of the **2-bits 1-to-4 demultiplexer**. The 2-bits con
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-09.png)
 
+## DeMux-1-8
+
 TODO
 
-* demux-1-8
 
 
 -------
