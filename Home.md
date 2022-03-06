@@ -370,9 +370,7 @@ assign {o3, o2, o1, o0} = i << sel;
 
 The **DeMux-1-4-bus** component is exactly the same as the DeMux-1-4, but all the outputs are grouped into a 4-bits **output bus**
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-06.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-05.png)
 
 
 TODO
