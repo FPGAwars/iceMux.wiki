@@ -45,7 +45,7 @@
       * [Implementation](#implementation-9)  
     * [Demux 1-4 Bus](#demux-1-4-bus)  
       * [Implementation](#implementation-10)  
-      * []()
+      * [N bits channel Demux-1-4](#n-bits-channel-demux-1-4)  
       
     
 
