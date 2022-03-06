@@ -398,9 +398,7 @@ The **1-to-4 Demuxes of N bits** can be built from 1-2 DeMuxes of 1 bits connect
 
 This is an example of use of the **2-bits 1-to-4 demultiplexer**. The 2-bits constant is displayed on four groups of two LEDs. Channel 0 is composed of LEDs 0 and 1, Channel 1: LEDs 2 and 3, Channel 2: LEDs 4 and 5 and Channel 3: LEDs 6 and 7. When the button is pressed, the output channel is increased 
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-10.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-09.png)
 
 TODO
 
