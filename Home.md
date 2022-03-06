@@ -405,6 +405,19 @@ This is an example of use of the **2-bits 1-to-4 demultiplexer**. The 2-bits con
 
 ## DeMux-1-8
 
+All the 1-to-8 demultiplexers are built from **1-to-4 DeMux**. There are different flavours
+
+### Standard DeMux-1-8
+
+TODO
+
+The **1-to-4 demultiplexer** have four output channels of 1-bit, one 1-bit input channel and one 1-bit **sel input**. The input is sent to the output channel given by the **sel** input: 0-3
+
+In this picture two similar **1-4 demuxes** are shown, with **flipped outputs**
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-01.png)  
+
+
 TODO
 
 
