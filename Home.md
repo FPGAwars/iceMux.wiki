@@ -46,6 +46,7 @@
     * [Demux 1-4 Bus](#demux-1-4-bus)  
       * [Implementation](#implementation-10)  
     * [N bits channel Demux-1-4](#n-bits-channel-demux-1-4)  
+      * [Implementation](#implementation-11)  
     
       
     
@@ -393,10 +394,11 @@ The **1-to-4 Demuxes of N bits** can be built from 1-2 DeMuxes of 1 bits connect
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-08.png)
 
+#### Example 10: 2-bits DeMux-1-4 with buttons and LEDs
 
-#### Example 8: 4-bits DeMux-1-2 with buttons and LEDs
+This is an example of use of the **2-bits 1-to-4 demultiplexer**. The 2-bits constant is displayed on four groups of two LEDs. Channel 0 is composed of LEDs 0 and 1, Channel 1: LEDs 2 and 3, Channel 2: LEDs 4 and 5 and Channel 3: LEDs 6 and 7. When the button is pressed, the output channel is increased 
 
-This is an example of use of the **4-bits 1-to-2 demultiplexer**. The 4-bits constant is displayed either on the 4 most significant LEDs or the 4 least significant LED, depending on the button SW1 
+TODO
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-2-10.png)
 
