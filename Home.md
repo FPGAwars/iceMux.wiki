@@ -414,9 +414,7 @@ The **1-to-8 demultiplexer** have eight output channels of 1-bit, one 1-bit inpu
 
 In this picture two similar **1-7 demuxes** are shown, with **flipped outputs**
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-01.png)  
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-01.png)  
 
 
 TODO
