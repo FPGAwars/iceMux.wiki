@@ -366,7 +366,7 @@ The **1-to-4 DeMux** is implemented from three **1-to-2 Demultiplexers** and a s
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-03.png)
 
-The **DeMux-1-2-verilog** is exactly the same than the **DeMux-1-2**, but implemented directly in **verilog**:
+The **DeMux-1-4-verilog** is exactly the same than the **DeMux-1-4**, but implemented directly in **verilog**:
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-04.png)
 
@@ -447,7 +447,13 @@ The **DeMux-1-8-bus** component is exactly the same as the DeMux-1-8, but all th
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-05.png)
 
+#### Implementation
 
+TODO
+
+The **DeMux-1-4-Bus** is implemented with a DeMux-1-4 connected to a joint block 
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-06.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
