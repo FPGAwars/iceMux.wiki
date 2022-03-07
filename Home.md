@@ -450,11 +450,9 @@ The **DeMux-1-8-bus** component is exactly the same as the DeMux-1-8, but all th
 
 #### Implementation
 
-TODO
+The **DeMux-1-8-Bus** is implemented with a DeMux-1-8 connected to a joint block 
 
-The **DeMux-1-4-Bus** is implemented with a DeMux-1-4 connected to a joint block 
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-06.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-06.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
