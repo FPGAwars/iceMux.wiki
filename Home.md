@@ -53,6 +53,7 @@
     * [Standard Demux-1-8](#standard-demux-1-8)  
       * [Example 11: Demux-1-8 with buttons and LEDs](#example-11-demux-1-8-with-buttons-and-leds)  
       * [Implementation](#implementation-12)  
+    * [Demux-1-8 Bus](#demux-1-8-bus)  
     
       
     
