@@ -416,6 +416,13 @@ In this picture two similar **1-7 demuxes** are shown, with **flipped outputs**
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-01.png)  
 
+#### Example 11: DeMux-1-8 with buttons and LEDs
+
+TODO
+
+This example is available on the `File/Examples/09-DeMux-1-4/Alhambra-II/09-DeMux-1-4-button-LED menu`. It is an example of manually testing a **1-to-4 DeMux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The 1-bit is sent to the LED0, 1, 2 or 3 sequentially. When the button is pressed, the next LED is ON
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-02.png)
 
 TODO
 
