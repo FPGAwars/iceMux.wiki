@@ -432,14 +432,12 @@ The **1-to-8 DeMux** is implemented from seven **1-to-2 Demultiplexers** and a s
 
 The **DeMux-1-8-verilog** is exactly the same than the **DeMux-1-8**, but implemented directly in **verilog**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-04.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-04.png)
 
 This is the **verilog code**:
 
 ```verilog
-assign {o3, o2, o1, o0} = i << sel;
+assign {o7,o6, o5, o4, o3, o2, o1, o0} = i << sel;
 
 ```
 
