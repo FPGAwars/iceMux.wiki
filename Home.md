@@ -51,7 +51,8 @@
       * [Example 10: 2-bits Demux-1-4 with buttons and LEDs](#example-10-2-bits-demux-1-4-with-buttons-and-leds)  
   * [Demux-1-8](#demux-1-8)  
     * [Standard Demux-1-8](#standard-demux-1-8)  
-    * [Example 11: Demux-1-8 with buttons and LEDs](#example-11-demux-1-8-with-buttons-and-leds)  
+      * [Example 11: Demux-1-8 with buttons and LEDs](#example-11-demux-1-8-with-buttons-and-leds)  
+      * [Implementation](#implementation-12)  
     
       
     
