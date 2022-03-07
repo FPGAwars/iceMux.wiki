@@ -392,7 +392,7 @@ The **DeMux-1-4-Bus** is implemented with a DeMux-1-4 connected to a joint block
 
 ### N-bits channel DeMux-1-4
 
-The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 4-to-1 muxes of different channel sizes are shown (2, 3, 4 and 8 bits):
+The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 1-to-4 demuxes of different channel sizes are shown (2, 3, 4 and 8 bits):
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-07.png)
 
@@ -453,6 +453,17 @@ The **DeMux-1-8-bus** component is exactly the same as the DeMux-1-8, but all th
 The **DeMux-1-8-Bus** is implemented with a DeMux-1-8 connected to a joint block 
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-06.png)
+
+
+### N-bits channel DeMux-1-8
+
+The **input channels** of multiplexer can have **any size**. These **N-bits channels** are sent to the N-bit output when selected. In this figure 1-to-8 demuxes of different channel sizes are shown (2, 3, 4 and 8 bits):
+
+TODO
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-07.png)
+
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
