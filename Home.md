@@ -56,6 +56,7 @@
     * [Demux-1-8 Bus](#demux-1-8-bus)  
       * [Implementation](#implementation-13)  
     * [N-bits channel Demux-18](#n-bits-channel-demux-1-8)  
+      * [Implementation](#implementation-14)  
     
       
     
