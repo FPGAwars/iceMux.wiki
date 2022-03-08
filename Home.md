@@ -464,6 +464,12 @@ The **input channels** of the demultiplexer can have **any size**. These **N-bit
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-07.png)
 
+#### Example 12: 2-bits DeMux-1-8 with buttons and LEDs
+
+This is an example of use of the **2-bits 1-to-8 demultiplexer**. The 2-bits constant is displayed on 16 virtual. When the button SW1 is pressed, the output channel is increased. The SW2 button select which group of 8 LEDs display on the LEDs (the 8 most significant or the 8 least significant) 
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-08.png)
+
 #### Implementation
 
 TODO
@@ -471,11 +477,7 @@ The **1-to-4 Demuxes of N bits** can be built from 1-2 DeMuxes of 1 bits connect
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-08.png)
 
-#### Example 12: 2-bits DeMux-1-8 with buttons and LEDs
 
-This is an example of use of the **2-bits 1-to-4 demultiplexer**. The 2-bits constant is displayed on four groups of two LEDs. Channel 0 is composed of LEDs 0 and 1, Channel 1: LEDs 2 and 3, Channel 2: LEDs 4 and 5 and Channel 3: LEDs 6 and 7. When the button is pressed, the output channel is increased 
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-4-09.png)
 
 
 -------
