@@ -473,7 +473,7 @@ This is an example of use of the **2-bits 1-to-8 demultiplexer**. The 2-bits con
 
 #### Implementation
 
-The **1-to-8 Demuxes of N bits** can be built from 1-2 DeMuxes of 1 bits connected in paralell. In this figure it is shown the **implementation of the 2-bits DeMux-1-8**:
+The **1-to-8 Demuxes of N bits** can be built from 1-8 DeMuxes of 1 bits connected in paralell. In this figure it is shown the **implementation of the 2-bits DeMux-1-8**:
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-09.png)
 
