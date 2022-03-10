@@ -60,7 +60,8 @@
       * [Implementation](#implementation-14)  
 * [Translations](#translations)  
 * [Organization of the collection](#organization-of-the-collection)  
-  * [Contributing to the collection](#contributing-to-the-collection)  
+* [Contributing to the collection](#contributing-to-the-collection)  
+  * [Important](#important)  
     
       
     
