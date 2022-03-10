@@ -477,6 +477,11 @@ The **1-to-8 Demuxes of N bits** can be built from 1-8 DeMuxes of 1 bits connect
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/demux-1-8-09.png)
 
+# Translations
+
+The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/translations-01.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
