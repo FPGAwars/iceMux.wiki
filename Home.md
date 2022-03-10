@@ -59,6 +59,7 @@
       * [Example 12: 2-bits Demux 1-8 with buttons and LEDs](#example-12-2-bits-demux-1-8-with-buttons-and-leds)  
       * [Implementation](#implementation-14)  
 * [Translations](#translations)  
+* [Organization of the collection](#organization-of-the-collection)  
     
       
     
