@@ -82,7 +82,7 @@ Find **information about collections** and **how to install** them on this link:
 
 # Multiplexers
 
-The main multiplexer are **2-to-1**, **4-to-1** and **8-to-1**. There are different flavours for all of them: Standard, Bus input and N-bits channel
+The main multiplexers are **2-to-1**, **4-to-1** and **8-to-1**. There are different flavours for all of them: Standard, Bus input and N-bits channel
 
 ## Mux-2-1
 
@@ -283,7 +283,9 @@ The main demultiplexer are **1-to-2**, **1-to-4** and **1-to-4**. There are diff
 
 ## DeMux-1-2
 
-All the demultiplexers are built from the basic **1-to-2 DeMux**, which in turn is built from **logic gates**. There are different flavours
+The main demultiplexers are **1-to-2**, **1-to-4** and **1-to-8**. There are different flavours for all of them: Standard, Bus input and N-bits channel
+
+All the demultiplexers are built from the basic **1-to-2 DeMux**, which in turn is built from **logic gates**
 
 ### Standard DeMux-1-2
 
