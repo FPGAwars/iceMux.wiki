@@ -505,6 +505,32 @@ This is the **Index** file:
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/index-01.png)
 
+# Contributing to the collection
+
+Contributions are welcome! 😀️
+
+You can contribute in different manners:
+
+* **Adding new blocks**
+* **Translating** the collection to your language
+* **Migrating** the examples to more boards
+
+These are the **steps to follow** for contributing:
+
+1. Fork the icegates repo into your github account
+2. Clone it to your computer
+3. Install the collection as an external collection, so that you can access it from icestudio (See: [Other uses: External collection](#other-uses-external-collections))
+4. Create your own block (See [Creating new blocks](#creating-new-blocks))  
+5. Save it and click on **Tools/Collection/Reload** for using it and testing it
+6. Commit and push to your repo
+7. Emit a pull request
+
+## Important!
+
+* **The main language is English**: Create all your blocks and examples in English (the English text should be inside de .ice files). Then translate it to your local language (if you like), following the instructions mentioned here: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)  
+
+* The **icegate** collection is ONLY FOR LOGIC GATES. If you want to contribute with other type of blocks, do it in its corresponding collection (iceMux, iceRegs, iceFF....)
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
