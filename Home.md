@@ -58,6 +58,7 @@
     * [N-bits channel Demux-18](#n-bits-channel-demux-1-8)  
       * [Example 12: 2-bits Demux 1-8 with buttons and LEDs](#example-12-2-bits-demux-1-8-with-buttons-and-leds)  
       * [Implementation](#implementation-14)  
+* [Translations](#translations)  
     
       
     
