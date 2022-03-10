@@ -503,7 +503,7 @@ This is the **Index** file:
 
 * **00-Index.ice**:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/index-01.png)
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/index-01.png)
 
 
 -------
