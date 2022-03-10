@@ -519,10 +519,10 @@ You can contribute in different manners:
 
 These are the **steps to follow** for contributing:
 
-1. Fork the icegates repo into your github account
+1. Fork the **icemux** repo into your github account
 2. Clone it to your computer
 3. Install the collection as an external collection, so that you can access it from icestudio (See: [Other uses: External collection](#other-uses-external-collections))
-4. Create your own block (See [Creating new blocks](#creating-new-blocks))  
+4. Create your own block 
 5. Save it and click on **Tools/Collection/Reload** for using it and testing it
 6. Commit and push to your repo
 7. Emit a pull request
@@ -531,7 +531,7 @@ These are the **steps to follow** for contributing:
 
 * **The main language is English**: Create all your blocks and examples in English (the English text should be inside de .ice files). Then translate it to your local language (if you like), following the instructions mentioned here: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)  
 
-* The **icegate** collection is ONLY FOR LOGIC GATES. If you want to contribute with other type of blocks, do it in its corresponding collection (iceMux, iceRegs, iceFF....)
+* The **icemux** collection is ONLY FOR MULTIPLEXERS/DEMULTIPLEXERS. If you want to contribute with other type of blocks, do it in its corresponding collection (iceK, iceGates, iceRegs, iceFF....)
 
 
 -------
