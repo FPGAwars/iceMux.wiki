@@ -72,7 +72,7 @@ In this collection you will find **Multiplexers and Demultiplexers**. Use these 
 
 # Installation in Icestudio  
 
-Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the icegates collection instead
+Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the icemux collection instead
 
 ### Quick Download:
 * Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceMux/releases)
